@@ -1,4 +1,4 @@
-# Evaluación Diagnóstica - Razonamiento Numérico (Cariamanga)
+# Evaluación Final - Razonamiento Numérico
 
 Plataforma de evaluación interactiva, estandarizada, responsiva (PC y móvil) y segura diseñada para Bachillerato General Unificado (BGU) y nivel preuniversitario.
 
